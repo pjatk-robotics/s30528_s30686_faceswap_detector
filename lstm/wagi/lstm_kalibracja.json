@@ -1,0 +1,20 @@
+{
+  "T": 1.9871387073513909,
+  "prog": 0.6307423913845548,
+  "min_trafnosc_fake": 0.95,
+  "md5_wag": "43a3fa905cc50d1addea98f3fc34502a",
+  "walidacja": {
+    "filmy": 1053,
+    "auc": 0.9851761007787012,
+    "trafnosc_fake_po": 0.9509918319719953,
+    "trafnosc_real_po": 0.9183673469387755,
+    "log_loss_przed": 0.18534788295586013,
+    "log_loss_po": 0.13487189610904873,
+    "bal_acc_prog_0.5_przed": 0.944517538637392,
+    "bal_acc_po": 0.9346795894553854,
+    "skrajne_przed": 0.8632478632478633,
+    "skrajne_po": 0.5014245014245015,
+    "bal_acc_srednia_klatek_po": 0.929577548639059
+  },
+  "prog_srednia_klatek": 0.4317225515842438
+}

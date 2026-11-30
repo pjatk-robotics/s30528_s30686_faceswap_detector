@@ -1,0 +1,24 @@
+# Pliki tymczasowe Pythona
+__pycache__/
+*.pyc
+
+# Zbiory danych (licencje nie pozwalają ich publikować) i przykładowe filmy
+Celeb-DF-v2/
+FaceForensics++_C23/
+archive (5)/
+DFDC/
+HiDF/
+*.mp4
+
+# Dane i cache tworzone przez programy
+dane_twarze/
+dane_wiele_twarzy/
+dane_zewnetrzne/
+cache_dane_twarze/
+cache_clip/
+
+# Wyniki tworzone przez programy
+predykcje_*.csv
+sedzia.json
+test_results_cm_rgb.png
+modele_klatkowe/wagi/runs/
